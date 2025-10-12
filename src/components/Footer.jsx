@@ -50,9 +50,7 @@ const Footer = () => (
         © 2025 HooBank. All Rights Reserved.
       </p>
 
-      <p className="font-poppins text-[14px] text-dimWhite mt-2 md:mt-0">
-        Made with ❤️ by <span className="text-secondary font-semibold">Tanvi</span>
-      </p>
+     
 
       <div className="flex flex-row md:mt-0 mt-6">
         {socialMedia.map((social, index) => (
